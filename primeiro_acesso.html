@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Primeiro Acesso - Troca de Senha</title>
+    <style>
+        body { font-family: Arial; background: #f4f4f4; display: flex; justify-content: center; align-items: center; height: 100vh; }
+        .box { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); width: 300px; }
+        input { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 4px; }
+        button { width: 100%; padding: 10px; background: #28a745; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h2>Primeira Vez?</h2>
+        <p>Você precisa definir uma nova senha para continuar.</p>
+        <form action="/primeiro-acesso" method="POST">
+            <input type="password" name="senha" placeholder="Nova Senha" required>
+            <button type="submit">Atualizar Senha</button>
+        </form>
+    </div>
+</body>
+</html>
